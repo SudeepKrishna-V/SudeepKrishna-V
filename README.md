@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Sudeep Krishna V</h1>
+<h1 align="center">Hi👋, I'm Sudeep Krishna V</h1>
 
 <h3 align="center">
 Software Engineering Student | Full-Stack Developer | Data Analytics Enthusiast
